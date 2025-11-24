@@ -1,0 +1,9 @@
+{
+  "name": "ETHIO🛍",
+  "description": "Ethiopia's modern marketplace for items, cars, properties, and jobs. Experience a premium, locally tailored trading platform.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
